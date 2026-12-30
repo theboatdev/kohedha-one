@@ -1,0 +1,39 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch src/server.js",
+    "start": "node src/server.js",
+    "db:local": "node scripts/dev-db.js",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "leads:list": "node --env-file=.env scripts/leads-list.js",
+    "leads:status": "node --env-file=.env scripts/leads-status.js",
+    "leads:summary": "node --env-file=.env scripts/leads-summary.js",
+    "proposal:new": "node --env-file=.env scripts/proposal-new.js"
+  },
+  "dependencies": {
+    "@kohedha-one/shared": "workspace:*",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "mongodb": "^8.0.0",
+    "pino": "^10.4.0",
+    "pino-http": "^11.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/supertest": "^7.2.1",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.1",
+    "mongodb-memory-server": "^12.1.0",
+    "supertest": "^7.3.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  }
+}

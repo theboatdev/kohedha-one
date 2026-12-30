@@ -1,0 +1,24 @@
+{
+  "name": "kohedha-one",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --if-present run dev",
+    "db:local": "pnpm --filter api run db:local",
+    "build": "pnpm -r --if-present run build",
+    "lint": "pnpm -r --if-present run lint",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test": "pnpm -r --if-present run test",
+    "leads:list": "pnpm --filter api run leads:list",
+    "leads:status": "pnpm --filter api run leads:status",
+    "leads:summary": "pnpm --filter api run leads:summary",
+    "proposal:new": "pnpm --filter api run proposal:new",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

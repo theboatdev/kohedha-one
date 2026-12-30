@@ -1,0 +1,10 @@
+packages:
+  - web
+  - api
+  - shared
+
+allowBuilds:
+  mongodb-memory-server: true
+  sharp: true
+  unrs-resolver: true
+  esbuild: true
