@@ -1,0 +1,12 @@
+# Install workspace dependencies from the repository root, then build the web app.
+[build]
+  base = "."
+  command = "pnpm --filter web build"
+  publish = "web/.next"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# The Next.js runtime serves App Router pages, dynamic routes and Server Actions.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
